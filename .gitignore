@@ -9,9 +9,6 @@
 *.sqlite
 spider/database/
 
-# Results / outputs (optional)
-results/
-
 # Python
 __pycache__/
 *.pyc
