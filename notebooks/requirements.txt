@@ -1,0 +1,19 @@
+# Core dependencies for fine-tuning LLMs
+unsloth>=2024.8
+transformers>=4.44.0
+trl>=0.9.0
+peft>=0.12.0
+accelerate>=0.33.0
+bitsandbytes>=0.43.0
+
+# Data processing
+datasets>=2.20.0
+sqlparse>=0.5.0
+
+# HuggingFace integration
+huggingface_hub>=0.24.0
+
+# Utilities
+torch>=2.3.0
+numpy>=1.26.0
+tqdm>=4.66.0
